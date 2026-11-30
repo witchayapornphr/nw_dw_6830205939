@@ -6,7 +6,12 @@
 
 ```python
 python -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
+python scripts/data_extract.py
+pip install duckdb
 
 print('Hello World')
 ```
+python scripts/query.py "DESCRIBE raw.employees" # เช็คว่ามีกี่แถว
+dbt run --select stg_employees
