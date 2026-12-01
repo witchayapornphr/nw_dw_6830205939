@@ -9,6 +9,12 @@ sources:
         description: ลูกค้า
       - name: employees
         description: พนักงาน
+      - name: order_details
+        description: รายละเอียดคำสั่งซื้อ
+      - name: orders
+        description: คำสั่งซื้อ
+      - name: products
+        description: สินค้า
       - name: shippers
         description: ผู้ขนส่ง
       - name: suppliers

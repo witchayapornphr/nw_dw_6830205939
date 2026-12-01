@@ -9,7 +9,7 @@ python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 python scripts/data_extract.py
-pip install duckdb
+pip install duckdb dbt-duckdb
 
 print('Hello World')
 ```
