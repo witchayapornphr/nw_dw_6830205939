@@ -14,4 +14,4 @@ pip install duckdb dbt-duckdb
 print('Hello World')
 ```
 python scripts/query.py "DESCRIBE raw.employees" # เช็คว่ามีกี่แถว
-dbt run --select stg_employees #test
+dbt run --select stg_employees #test test
