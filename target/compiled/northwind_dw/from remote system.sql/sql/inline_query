@@ -1,0 +1,1 @@
+select supplier_id, product_id, discontinued, category from "northwind"."main_staging"."stg_products" where product_id = 74 or category = 'Dairy products'
