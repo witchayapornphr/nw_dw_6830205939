@@ -13,7 +13,7 @@
     target_level,
     quantity_per_unit,
     cast(discontinued as boolean) as discontinued,
-    minimum_reorder_quantity,                     
+    minimum_reorder_quantity,
     case
         when category = 'Dairy `dl_northwind`.`products`' then 'Dairy products'
         else category

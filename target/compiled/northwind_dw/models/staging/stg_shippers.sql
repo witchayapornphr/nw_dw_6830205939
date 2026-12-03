@@ -1,6 +1,6 @@
 select
     id as shipper_id,
-    company as hipper_company,
+    company as shipper_company,
     city,
     last_name,
     first_name,
@@ -16,5 +16,5 @@ select
     country_region,
     web_page,
     notes,
-    attachments   
+    attachments
 from "northwind"."raw"."shippers"
