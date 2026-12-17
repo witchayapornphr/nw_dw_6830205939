@@ -20,5 +20,6 @@
     web_page,
     notes,
     attachments
+    
 from "northwind"."raw"."employees"
   );
