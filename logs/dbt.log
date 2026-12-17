@@ -33533,3 +33533,1677 @@ alter table "northwind"."main_warehouse"."fact_sales__dbt_tmp" rename to "fact_s
 [0m14:31:05.160357 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B4D9A6E510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B4DA0259D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B4D9A3DC70>]}
 [0m14:31:05.160920 [debug] [MainThread]: Flushing usage events
 [0m14:31:07.790406 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:33:27.640711 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023409D61400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023407890E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002340C8779D0>]}
+
+
+============================== 14:33:27.646528 | 3bf53f29-de0a-4a6c-bab4-8151d105a68c ==============================
+[0m14:33:27.646528 [info ] [MainThread]: Running with dbt=1.12.7
+[0m14:33:27.647338 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Admin\\Documents\\Github\\nw_dw_6830205939', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt test --select test_type:singular', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Admin\\Documents\\Github\\nw_dw_6830205939\\logs'}
+[0m14:33:28.031405 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '3bf53f29-de0a-4a6c-bab4-8151d105a68c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002340CBD6D70>]}
+[0m14:33:28.124528 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '3bf53f29-de0a-4a6c-bab4-8151d105a68c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002340CC71370>]}
+[0m14:33:28.128138 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m14:33:28.446983 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m14:33:28.688778 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 2 files changed.
+[0m14:33:28.689891 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://tests\discount.sql
+[0m14:33:28.690388 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://tests\shipped_date.sql
+[0m14:33:28.983812 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '3bf53f29-de0a-4a6c-bab4-8151d105a68c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002340CBF6E50>]}
+[0m14:33:29.170375 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\manifest.json
+[0m14:33:29.174914 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\semantic_manifest.json
+[0m14:33:29.205808 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\osi_document.json
+[0m14:33:29.240044 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '3bf53f29-de0a-4a6c-bab4-8151d105a68c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002340D3C0AA0>]}
+[0m14:33:29.240653 [info ] [MainThread]: Found 15 models, 32 data tests, 9 sources, 512 macros
+[0m14:33:29.241261 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3bf53f29-de0a-4a6c-bab4-8151d105a68c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002340D4EA190>]}
+[0m14:33:29.244622 [info ] [MainThread]: 
+[0m14:33:29.245403 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:33:29.246042 [info ] [MainThread]: 
+[0m14:33:29.246986 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m14:33:29.255006 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_northwind_main_staging'
+[0m14:33:29.342576 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m14:33:29.343184 [debug] [ThreadPool]: On list_northwind_main_staging: BEGIN
+[0m14:33:29.343561 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:33:29.406902 [debug] [ThreadPool]: SQL status: OK in 0.063 seconds
+[0m14:33:29.407713 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m14:33:29.408247 [debug] [ThreadPool]: On list_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_main_staging"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_staging'
+    and lower(table_catalog) = 'northwind'
+  
+[0m14:33:29.436633 [debug] [ThreadPool]: SQL status: OK in 0.028 seconds
+[0m14:33:29.438927 [debug] [ThreadPool]: On list_northwind_main_staging: ROLLBACK
+[0m14:33:29.440072 [debug] [ThreadPool]: On list_northwind_main_staging: Close
+[0m14:33:29.441147 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind_main_staging, now list_northwind_main_warehouse)
+[0m14:33:29.444244 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_warehouse"
+[0m14:33:29.444641 [debug] [ThreadPool]: On list_northwind_main_warehouse: BEGIN
+[0m14:33:29.445000 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m14:33:29.445714 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m14:33:29.446084 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_warehouse"
+[0m14:33:29.446433 [debug] [ThreadPool]: On list_northwind_main_warehouse: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_main_warehouse"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_warehouse'
+    and lower(table_catalog) = 'northwind'
+  
+[0m14:33:29.451210 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m14:33:29.453126 [debug] [ThreadPool]: On list_northwind_main_warehouse: ROLLBACK
+[0m14:33:29.453892 [debug] [ThreadPool]: On list_northwind_main_warehouse: Close
+[0m14:33:29.455893 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3bf53f29-de0a-4a6c-bab4-8151d105a68c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002340D6D2340>]}
+[0m14:33:29.456567 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:33:29.456916 [debug] [MainThread]: On master: BEGIN
+[0m14:33:29.457225 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:33:29.458176 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m14:33:29.458844 [debug] [MainThread]: On master: COMMIT
+[0m14:33:29.459379 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:33:29.459901 [debug] [MainThread]: On master: COMMIT
+[0m14:33:29.460742 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:33:29.461347 [debug] [MainThread]: On master: Close
+[0m14:33:29.467269 [debug] [Thread-1 (]: Began running node test.northwind_dw.assert_fact_sales_grain
+[0m14:33:29.467927 [info ] [Thread-1 (]: 1 of 5 START test assert_fact_sales_grain ...................................... [RUN]
+[0m14:33:29.468942 [debug] [Thread-1 (]: Acquiring new duckdb connection 'test.northwind_dw.assert_fact_sales_grain'
+[0m14:33:29.469796 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.assert_fact_sales_grain
+[0m14:33:29.478205 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.assert_fact_sales_grain"
+[0m14:33:29.479526 [debug] [Thread-1 (]: Began executing node test.northwind_dw.assert_fact_sales_grain
+[0m14:33:29.480675 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:33:29.481129 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_grain"} */
+select database_name, type from duckdb_databases()
+[0m14:33:29.481628 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m14:33:29.483868 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:33:29.485509 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:33:29.485980 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_grain"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('northwind')
+                      and lower(schema_name) = lower('main_dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m14:33:29.488201 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:33:29.513733 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.assert_fact_sales_grain"
+[0m14:33:29.516520 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:33:29.517302 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: BEGIN
+[0m14:33:29.518858 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:33:29.519312 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:33:29.519717 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_grain"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  select
+    source_system,
+    order_id,
+    product_key,
+    count(*) as n
+from "northwind"."main_warehouse"."fact_sales"
+group by
+    source_system,
+    order_id,
+    product_key
+having count(*) > 1
+  
+  
+      
+    ) dbt_internal_test
+[0m14:33:29.524591 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m14:33:29.530324 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: ROLLBACK
+[0m14:33:29.531157 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: Close
+[0m14:33:29.532396 [info ] [Thread-1 (]: 1 of 5 PASS assert_fact_sales_grain ............................................ [[32mPASS[0m in 0.06s]
+[0m14:33:29.533625 [debug] [Thread-1 (]: Finished running node test.northwind_dw.assert_fact_sales_grain
+[0m14:33:29.534717 [debug] [Thread-1 (]: Began running node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:33:29.535529 [info ] [Thread-1 (]: 2 of 5 START test assert_fact_sales_reconciles_with_raw ........................ [RUN]
+[0m14:33:29.536382 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.assert_fact_sales_grain, now test.northwind_dw.assert_fact_sales_reconciles_with_raw)
+[0m14:33:29.536821 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:33:29.539095 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:33:29.540261 [debug] [Thread-1 (]: Began executing node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:33:29.542255 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:33:29.543289 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:33:29.543713 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: BEGIN
+[0m14:33:29.544078 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:33:29.545228 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:33:29.545894 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:33:29.546533 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_reconciles_with_raw"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- ยอดขายสุทธิต้องไม่ติดลบ
+
+select source_system,
+    order_id,
+    quantity,
+    unit_price,
+    discount,
+    net_amount
+from "northwind"."main_warehouse"."fact_sales"
+where net_amount < 0
+  
+  
+      
+    ) dbt_internal_test
+[0m14:33:29.549734 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m14:33:29.554017 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: ROLLBACK
+[0m14:33:29.554921 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: Close
+[0m14:33:29.555747 [info ] [Thread-1 (]: 2 of 5 PASS assert_fact_sales_reconciles_with_raw .............................. [[32mPASS[0m in 0.02s]
+[0m14:33:29.556492 [debug] [Thread-1 (]: Finished running node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:33:29.556966 [debug] [Thread-1 (]: Began running node test.northwind_dw.assert_net_amount_not_negative
+[0m14:33:29.557353 [info ] [Thread-1 (]: 3 of 5 START test assert_net_amount_not_negative ............................... [RUN]
+[0m14:33:29.557864 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.assert_fact_sales_reconciles_with_raw, now test.northwind_dw.assert_net_amount_not_negative)
+[0m14:33:29.558255 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.assert_net_amount_not_negative
+[0m14:33:29.561995 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:33:29.563478 [debug] [Thread-1 (]: Began executing node test.northwind_dw.assert_net_amount_not_negative
+[0m14:33:29.566075 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:33:29.568619 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:33:29.569091 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: BEGIN
+[0m14:33:29.569484 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:33:29.570368 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:33:29.570781 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:33:29.571194 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_net_amount_not_negative"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  --ยอดขายรวมในคลังต้องเท่ากับยอดที่คํานวณตรงจากชั้น raw ของ 2 ระบบ
+
+with source_total as (
+    select sum(quantity * unit_price * (1 - discount)) as amount
+    from (
+        select quantity, unit_price, discount
+        from "northwind"."raw"."order_details"
+        union all
+        select quantity, unit_price, discount
+        from "northwind"."raw"."legacy_order_details"
+    )
+),
+warehouse_total as (
+    select sum(net_amount) as amount from "northwind"."main_warehouse"."fact_sales"
+)
+select s.amount, w.amount, w.amount - s.amount as difference
+from source_total s cross join warehouse_total w
+where abs(w.amount - s.amount) > 0.01
+  
+  
+      
+    ) dbt_internal_test
+[0m14:33:29.576709 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m14:33:29.578649 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: ROLLBACK
+[0m14:33:29.579673 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: Close
+[0m14:33:29.580435 [info ] [Thread-1 (]: 3 of 5 PASS assert_net_amount_not_negative ..................................... [[32mPASS[0m in 0.02s]
+[0m14:33:29.581124 [debug] [Thread-1 (]: Finished running node test.northwind_dw.assert_net_amount_not_negative
+[0m14:33:29.582185 [debug] [Thread-1 (]: Began running node test.northwind_dw.discount
+[0m14:33:29.582696 [info ] [Thread-1 (]: 4 of 5 START test discount ..................................................... [RUN]
+[0m14:33:29.583807 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.assert_net_amount_not_negative, now test.northwind_dw.discount)
+[0m14:33:29.584216 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.discount
+[0m14:33:29.586572 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.discount"
+[0m14:33:29.587948 [debug] [Thread-1 (]: Began executing node test.northwind_dw.discount
+[0m14:33:29.589840 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.discount"
+[0m14:33:29.590893 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.discount"
+[0m14:33:29.591304 [debug] [Thread-1 (]: On test.northwind_dw.discount: BEGIN
+[0m14:33:29.591683 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:33:29.592576 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:33:29.593066 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.discount"
+[0m14:33:29.593450 [debug] [Thread-1 (]: On test.northwind_dw.discount: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.discount"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  --ส่วนลดอยู่ระหว่าง 0 ถึง 1
+
+select source_system, order_id, discount
+from "northwind"."main_warehouse"."fact_sales"
+where discount < 0
+    or discount > 1
+  
+  
+      
+    ) dbt_internal_test
+[0m14:33:29.595962 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:33:29.597816 [debug] [Thread-1 (]: On test.northwind_dw.discount: ROLLBACK
+[0m14:33:29.598796 [debug] [Thread-1 (]: On test.northwind_dw.discount: Close
+[0m14:33:29.599651 [info ] [Thread-1 (]: 4 of 5 PASS discount ........................................................... [[32mPASS[0m in 0.02s]
+[0m14:33:29.601485 [debug] [Thread-1 (]: Finished running node test.northwind_dw.discount
+[0m14:33:29.601996 [debug] [Thread-1 (]: Began running node test.northwind_dw.shipped_date
+[0m14:33:29.602479 [info ] [Thread-1 (]: 5 of 5 START test shipped_date ................................................. [RUN]
+[0m14:33:29.603349 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.discount, now test.northwind_dw.shipped_date)
+[0m14:33:29.603846 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.shipped_date
+[0m14:33:29.606622 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.shipped_date"
+[0m14:33:29.607911 [debug] [Thread-1 (]: Began executing node test.northwind_dw.shipped_date
+[0m14:33:29.609816 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.shipped_date"
+[0m14:33:29.611138 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.shipped_date"
+[0m14:33:29.611565 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: BEGIN
+[0m14:33:29.611929 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:33:29.612986 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:33:29.613410 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.shipped_date"
+[0m14:33:29.613788 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.shipped_date"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  --วันส่งไม่มาก่อนวันสั่งซื้อ
+
+select f.order_id, d.full_date, f.shipped_date
+from "northwind"."main_warehouse"."fact_sales" f
+join "northwind"."main_warehouse"."dim_date" d
+    on d.date_key = f.order_date_key
+where f.shipped_date < d.full_date
+  
+  
+      
+    ) dbt_internal_test
+[0m14:33:29.620338 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m14:33:29.622419 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: ROLLBACK
+[0m14:33:29.623267 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: Close
+[0m14:33:29.624086 [info ] [Thread-1 (]: 5 of 5 PASS shipped_date ....................................................... [[32mPASS[0m in 0.02s]
+[0m14:33:29.624821 [debug] [Thread-1 (]: Finished running node test.northwind_dw.shipped_date
+[0m14:33:29.626957 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:33:29.627445 [debug] [MainThread]: On master: BEGIN
+[0m14:33:29.627864 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m14:33:29.628792 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m14:33:29.629185 [debug] [MainThread]: On master: COMMIT
+[0m14:33:29.629513 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:33:29.629836 [debug] [MainThread]: On master: COMMIT
+[0m14:33:29.630458 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:33:29.630823 [debug] [MainThread]: On master: Close
+[0m14:33:29.631290 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:33:29.632105 [debug] [MainThread]: Connection 'list_northwind_main_warehouse' was properly closed.
+[0m14:33:29.632698 [debug] [MainThread]: Connection 'test.northwind_dw.shipped_date' was properly closed.
+[0m14:33:29.633340 [info ] [MainThread]: 
+[0m14:33:29.634115 [info ] [MainThread]: Finished running 5 data tests in 0 hours 0 minutes and 0.39 seconds (0.39s).
+[0m14:33:29.636008 [debug] [MainThread]: Command end result
+[0m14:33:29.693486 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\manifest.json
+[0m14:33:29.697866 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\semantic_manifest.json
+[0m14:33:29.702581 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\osi_document.json
+[0m14:33:29.712544 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\run_results.json
+[0m14:33:29.713011 [info ] [MainThread]: 
+[0m14:33:29.713502 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:33:29.713913 [info ] [MainThread]: 
+[0m14:33:29.714311 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5
+[0m14:33:29.716641 [debug] [MainThread]: Command `python -m dbt.cli.main test` succeeded at 14:33:29.716423 after 2.33 seconds
+[0m14:33:29.717240 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002340D48CE90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002340D8D8890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002340D8D8680>]}
+[0m14:33:29.717724 [debug] [MainThread]: Flushing usage events
+[0m14:33:35.156944 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:34:06.284765 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CFA3509160>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CFA1020B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CFA5FDFC50>]}
+
+
+============================== 14:34:06.290383 | 42992916-a26d-42e3-ad45-d8c3ff6cf352 ==============================
+[0m14:34:06.290383 [info ] [MainThread]: Running with dbt=1.12.7
+[0m14:34:06.291675 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Admin\\Documents\\Github\\nw_dw_6830205939', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt test --select test_type:singular', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\Admin\\Documents\\Github\\nw_dw_6830205939\\logs'}
+[0m14:34:06.655149 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '42992916-a26d-42e3-ad45-d8c3ff6cf352', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CFA63F6D70>]}
+[0m14:34:06.738819 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '42992916-a26d-42e3-ad45-d8c3ff6cf352', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CFA648D370>]}
+[0m14:34:06.742407 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m14:34:07.056558 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m14:34:07.293009 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:34:07.293617 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m14:34:07.293942 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:34:07.308130 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '42992916-a26d-42e3-ad45-d8c3ff6cf352', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CFA6B54D50>]}
+[0m14:34:07.506906 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\manifest.json
+[0m14:34:07.511667 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\semantic_manifest.json
+[0m14:34:07.548772 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\osi_document.json
+[0m14:34:07.587919 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '42992916-a26d-42e3-ad45-d8c3ff6cf352', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CFA6C61400>]}
+[0m14:34:07.588854 [info ] [MainThread]: Found 15 models, 32 data tests, 9 sources, 512 macros
+[0m14:34:07.589810 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '42992916-a26d-42e3-ad45-d8c3ff6cf352', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CFA6C45FD0>]}
+[0m14:34:07.593411 [info ] [MainThread]: 
+[0m14:34:07.594153 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:34:07.594697 [info ] [MainThread]: 
+[0m14:34:07.595624 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m14:34:07.606303 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_northwind_main_staging'
+[0m14:34:07.710056 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m14:34:07.710760 [debug] [ThreadPool]: On list_northwind_main_staging: BEGIN
+[0m14:34:07.711243 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:34:07.773689 [debug] [ThreadPool]: SQL status: OK in 0.062 seconds
+[0m14:34:07.774609 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m14:34:07.775284 [debug] [ThreadPool]: On list_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_main_staging"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_staging'
+    and lower(table_catalog) = 'northwind'
+  
+[0m14:34:07.803741 [debug] [ThreadPool]: SQL status: OK in 0.028 seconds
+[0m14:34:07.805935 [debug] [ThreadPool]: On list_northwind_main_staging: ROLLBACK
+[0m14:34:07.806721 [debug] [ThreadPool]: On list_northwind_main_staging: Close
+[0m14:34:07.807436 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind_main_staging, now list_northwind_main_warehouse)
+[0m14:34:07.808940 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_warehouse"
+[0m14:34:07.809366 [debug] [ThreadPool]: On list_northwind_main_warehouse: BEGIN
+[0m14:34:07.811633 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m14:34:07.812439 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m14:34:07.812797 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_warehouse"
+[0m14:34:07.813114 [debug] [ThreadPool]: On list_northwind_main_warehouse: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_main_warehouse"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_warehouse'
+    and lower(table_catalog) = 'northwind'
+  
+[0m14:34:07.816892 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m14:34:07.819291 [debug] [ThreadPool]: On list_northwind_main_warehouse: ROLLBACK
+[0m14:34:07.819937 [debug] [ThreadPool]: On list_northwind_main_warehouse: Close
+[0m14:34:07.822063 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '42992916-a26d-42e3-ad45-d8c3ff6cf352', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CFA6CB7AD0>]}
+[0m14:34:07.822809 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:34:07.823371 [debug] [MainThread]: On master: BEGIN
+[0m14:34:07.823815 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:34:07.824713 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m14:34:07.825224 [debug] [MainThread]: On master: COMMIT
+[0m14:34:07.825646 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:34:07.826026 [debug] [MainThread]: On master: COMMIT
+[0m14:34:07.826801 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:34:07.827232 [debug] [MainThread]: On master: Close
+[0m14:34:07.832385 [debug] [Thread-1 (]: Began running node test.northwind_dw.assert_fact_sales_grain
+[0m14:34:07.832884 [info ] [Thread-1 (]: 1 of 5 START test assert_fact_sales_grain ...................................... [RUN]
+[0m14:34:07.834201 [debug] [Thread-1 (]: Acquiring new duckdb connection 'test.northwind_dw.assert_fact_sales_grain'
+[0m14:34:07.835076 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.assert_fact_sales_grain
+[0m14:34:07.844448 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.assert_fact_sales_grain"
+[0m14:34:07.846650 [debug] [Thread-1 (]: Began executing node test.northwind_dw.assert_fact_sales_grain
+[0m14:34:07.848036 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:34:07.849099 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_grain"} */
+select database_name, type from duckdb_databases()
+[0m14:34:07.850189 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m14:34:07.853173 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m14:34:07.855137 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:34:07.855752 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_grain"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('northwind')
+                      and lower(schema_name) = lower('main_dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m14:34:07.858109 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:34:07.893514 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.assert_fact_sales_grain"
+[0m14:34:07.895338 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:34:07.895819 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: BEGIN
+[0m14:34:07.896904 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:34:07.897349 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:34:07.897752 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_grain"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  select
+    source_system,
+    order_id,
+    product_key,
+    count(*) as n
+from "northwind"."main_warehouse"."fact_sales"
+group by
+    source_system,
+    order_id,
+    product_key
+having count(*) > 1
+  
+  
+      
+    ) dbt_internal_test
+[0m14:34:07.904288 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m14:34:07.910223 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: ROLLBACK
+[0m14:34:07.911130 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: Close
+[0m14:34:07.912026 [info ] [Thread-1 (]: 1 of 5 PASS assert_fact_sales_grain ............................................ [[32mPASS[0m in 0.08s]
+[0m14:34:07.913148 [debug] [Thread-1 (]: Finished running node test.northwind_dw.assert_fact_sales_grain
+[0m14:34:07.913794 [debug] [Thread-1 (]: Began running node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:34:07.914321 [info ] [Thread-1 (]: 2 of 5 START test assert_fact_sales_reconciles_with_raw ........................ [RUN]
+[0m14:34:07.915971 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.assert_fact_sales_grain, now test.northwind_dw.assert_fact_sales_reconciles_with_raw)
+[0m14:34:07.916552 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:34:07.920655 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:34:07.922341 [debug] [Thread-1 (]: Began executing node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:34:07.924383 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:34:07.925471 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:34:07.925973 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: BEGIN
+[0m14:34:07.926374 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:34:07.927278 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:34:07.927702 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:34:07.928128 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_reconciles_with_raw"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- ยอดขายสุทธิต้องไม่ติดลบ
+
+select source_system,
+    order_id,
+    quantity,
+    unit_price,
+    discount,
+    net_amount
+from "northwind"."main_warehouse"."fact_sales"
+where net_amount < 0
+  
+  
+      
+    ) dbt_internal_test
+[0m14:34:07.930643 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:34:07.935306 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: ROLLBACK
+[0m14:34:07.936716 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: Close
+[0m14:34:07.937996 [info ] [Thread-1 (]: 2 of 5 PASS assert_fact_sales_reconciles_with_raw .............................. [[32mPASS[0m in 0.02s]
+[0m14:34:07.939411 [debug] [Thread-1 (]: Finished running node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:34:07.940445 [debug] [Thread-1 (]: Began running node test.northwind_dw.assert_net_amount_not_negative
+[0m14:34:07.941239 [info ] [Thread-1 (]: 3 of 5 START test assert_net_amount_not_negative ............................... [RUN]
+[0m14:34:07.942197 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.assert_fact_sales_reconciles_with_raw, now test.northwind_dw.assert_net_amount_not_negative)
+[0m14:34:07.942610 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.assert_net_amount_not_negative
+[0m14:34:07.945514 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:34:07.946643 [debug] [Thread-1 (]: Began executing node test.northwind_dw.assert_net_amount_not_negative
+[0m14:34:07.949503 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:34:07.951223 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:34:07.951785 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: BEGIN
+[0m14:34:07.952192 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:34:07.953405 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:34:07.953969 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:34:07.954468 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_net_amount_not_negative"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  --ยอดขายรวมในคลังต้องเท่ากับยอดที่คํานวณตรงจากชั้น raw ของ 2 ระบบ
+
+with source_total as (
+    select sum(quantity * unit_price * (1 - discount)) as amount
+    from (
+        select quantity, unit_price, discount
+        from "northwind"."raw"."order_details"
+        union all
+        select quantity, unit_price, discount
+        from "northwind"."raw"."legacy_order_details"
+    )
+),
+warehouse_total as (
+    select sum(net_amount) as amount from "northwind"."main_warehouse"."fact_sales"
+)
+select s.amount, w.amount, w.amount - s.amount as difference
+from source_total s cross join warehouse_total w
+where abs(w.amount - s.amount) > 0.01
+  
+  
+      
+    ) dbt_internal_test
+[0m14:34:07.959865 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m14:34:07.961591 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: ROLLBACK
+[0m14:34:07.962370 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: Close
+[0m14:34:07.963129 [info ] [Thread-1 (]: 3 of 5 PASS assert_net_amount_not_negative ..................................... [[32mPASS[0m in 0.02s]
+[0m14:34:07.964264 [debug] [Thread-1 (]: Finished running node test.northwind_dw.assert_net_amount_not_negative
+[0m14:34:07.964732 [debug] [Thread-1 (]: Began running node test.northwind_dw.discount
+[0m14:34:07.965130 [info ] [Thread-1 (]: 4 of 5 START test discount ..................................................... [RUN]
+[0m14:34:07.966663 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.assert_net_amount_not_negative, now test.northwind_dw.discount)
+[0m14:34:07.967411 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.discount
+[0m14:34:07.970954 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.discount"
+[0m14:34:07.972187 [debug] [Thread-1 (]: Began executing node test.northwind_dw.discount
+[0m14:34:07.974063 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.discount"
+[0m14:34:07.975100 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.discount"
+[0m14:34:07.975520 [debug] [Thread-1 (]: On test.northwind_dw.discount: BEGIN
+[0m14:34:07.975887 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:34:07.976773 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:34:07.977152 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.discount"
+[0m14:34:07.977535 [debug] [Thread-1 (]: On test.northwind_dw.discount: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.discount"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  --ส่วนลดอยู่ระหว่าง 0 ถึง 1
+
+select source_system, order_id, discount
+from "northwind"."main_warehouse"."fact_sales"
+where discount < 0
+    or discount > 1
+  
+  
+      
+    ) dbt_internal_test
+[0m14:34:07.979963 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:34:07.982949 [debug] [Thread-1 (]: On test.northwind_dw.discount: ROLLBACK
+[0m14:34:07.984752 [debug] [Thread-1 (]: On test.northwind_dw.discount: Close
+[0m14:34:07.985680 [info ] [Thread-1 (]: 4 of 5 PASS discount ........................................................... [[32mPASS[0m in 0.02s]
+[0m14:34:07.986530 [debug] [Thread-1 (]: Finished running node test.northwind_dw.discount
+[0m14:34:07.986964 [debug] [Thread-1 (]: Began running node test.northwind_dw.shipped_date
+[0m14:34:07.987412 [info ] [Thread-1 (]: 5 of 5 START test shipped_date ................................................. [RUN]
+[0m14:34:07.988225 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.discount, now test.northwind_dw.shipped_date)
+[0m14:34:07.989008 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.shipped_date
+[0m14:34:07.992633 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.shipped_date"
+[0m14:34:07.994609 [debug] [Thread-1 (]: Began executing node test.northwind_dw.shipped_date
+[0m14:34:07.996727 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.shipped_date"
+[0m14:34:07.998018 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.shipped_date"
+[0m14:34:07.999328 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: BEGIN
+[0m14:34:07.999995 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:34:08.001700 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:34:08.002517 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.shipped_date"
+[0m14:34:08.003116 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.shipped_date"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  --วันส่งไม่มาก่อนวันสั่งซื้อ
+
+select f.order_id, d.full_date, f.shipped_date
+from "northwind"."main_warehouse"."fact_sales" f
+join "northwind"."main_warehouse"."dim_date" d
+    on d.date_key = f.order_date_key
+where f.shipped_date < d.full_date
+  
+  
+      
+    ) dbt_internal_test
+[0m14:34:08.008231 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m14:34:08.010263 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: ROLLBACK
+[0m14:34:08.011038 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: Close
+[0m14:34:08.011841 [info ] [Thread-1 (]: 5 of 5 PASS shipped_date ....................................................... [[32mPASS[0m in 0.02s]
+[0m14:34:08.012897 [debug] [Thread-1 (]: Finished running node test.northwind_dw.shipped_date
+[0m14:34:08.015023 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:34:08.016962 [debug] [MainThread]: On master: BEGIN
+[0m14:34:08.017723 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m14:34:08.018994 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m14:34:08.019462 [debug] [MainThread]: On master: COMMIT
+[0m14:34:08.019828 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:34:08.020145 [debug] [MainThread]: On master: COMMIT
+[0m14:34:08.020757 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:34:08.021768 [debug] [MainThread]: On master: Close
+[0m14:34:08.022289 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:34:08.022602 [debug] [MainThread]: Connection 'list_northwind_main_warehouse' was properly closed.
+[0m14:34:08.022926 [debug] [MainThread]: Connection 'test.northwind_dw.shipped_date' was properly closed.
+[0m14:34:08.023283 [info ] [MainThread]: 
+[0m14:34:08.024012 [info ] [MainThread]: Finished running 5 data tests in 0 hours 0 minutes and 0.43 seconds (0.43s).
+[0m14:34:08.026057 [debug] [MainThread]: Command end result
+[0m14:34:08.084585 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\manifest.json
+[0m14:34:08.089981 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\semantic_manifest.json
+[0m14:34:08.093376 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\osi_document.json
+[0m14:34:08.105558 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\run_results.json
+[0m14:34:08.105997 [info ] [MainThread]: 
+[0m14:34:08.106790 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:34:08.107329 [info ] [MainThread]: 
+[0m14:34:08.108000 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5
+[0m14:34:08.109405 [debug] [MainThread]: Command `python -m dbt.cli.main test` succeeded at 14:34:08.109258 after 2.08 seconds
+[0m14:34:08.109866 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CFA6C79CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CFA70176A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CFA7017540>]}
+[0m14:34:08.110320 [debug] [MainThread]: Flushing usage events
+[0m14:34:10.023147 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:36:29.555131 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022599F39160>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022597A60B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002259CA1BC50>]}
+
+
+============================== 14:36:29.560623 | 43d75797-2adc-4a7d-9a50-d4494c2cf346 ==============================
+[0m14:36:29.560623 [info ] [MainThread]: Running with dbt=1.12.7
+[0m14:36:29.561516 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Admin\\Documents\\Github\\nw_dw_6830205939', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt test --select test_type:singular', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Admin\\Documents\\Github\\nw_dw_6830205939\\logs'}
+[0m14:36:29.916772 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '43d75797-2adc-4a7d-9a50-d4494c2cf346', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002259CD36D70>]}
+[0m14:36:30.005562 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '43d75797-2adc-4a7d-9a50-d4494c2cf346', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002259CDCD370>]}
+[0m14:36:30.009880 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m14:36:30.326697 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m14:36:30.535236 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:36:30.535805 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m14:36:30.536127 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:36:30.551187 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '43d75797-2adc-4a7d-9a50-d4494c2cf346', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002259D494D50>]}
+[0m14:36:30.747611 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\manifest.json
+[0m14:36:30.751065 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\semantic_manifest.json
+[0m14:36:30.775440 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\osi_document.json
+[0m14:36:30.810530 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '43d75797-2adc-4a7d-9a50-d4494c2cf346', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002259D5A5400>]}
+[0m14:36:30.811189 [info ] [MainThread]: Found 15 models, 32 data tests, 9 sources, 512 macros
+[0m14:36:30.811799 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '43d75797-2adc-4a7d-9a50-d4494c2cf346', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002259D589FD0>]}
+[0m14:36:30.814622 [info ] [MainThread]: 
+[0m14:36:30.815430 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:36:30.816049 [info ] [MainThread]: 
+[0m14:36:30.817181 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m14:36:30.827507 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_northwind_main_staging'
+[0m14:36:30.919335 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m14:36:30.919886 [debug] [ThreadPool]: On list_northwind_main_staging: BEGIN
+[0m14:36:30.920210 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:36:30.977715 [debug] [ThreadPool]: SQL status: OK in 0.057 seconds
+[0m14:36:30.978450 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m14:36:30.978941 [debug] [ThreadPool]: On list_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_main_staging"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_staging'
+    and lower(table_catalog) = 'northwind'
+  
+[0m14:36:31.003430 [debug] [ThreadPool]: SQL status: OK in 0.024 seconds
+[0m14:36:31.005683 [debug] [ThreadPool]: On list_northwind_main_staging: ROLLBACK
+[0m14:36:31.006469 [debug] [ThreadPool]: On list_northwind_main_staging: Close
+[0m14:36:31.007471 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind_main_staging, now list_northwind_main_warehouse)
+[0m14:36:31.009059 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_warehouse"
+[0m14:36:31.009441 [debug] [ThreadPool]: On list_northwind_main_warehouse: BEGIN
+[0m14:36:31.009761 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m14:36:31.013302 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m14:36:31.014058 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_warehouse"
+[0m14:36:31.014475 [debug] [ThreadPool]: On list_northwind_main_warehouse: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_main_warehouse"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_warehouse'
+    and lower(table_catalog) = 'northwind'
+  
+[0m14:36:31.018667 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m14:36:31.020343 [debug] [ThreadPool]: On list_northwind_main_warehouse: ROLLBACK
+[0m14:36:31.021048 [debug] [ThreadPool]: On list_northwind_main_warehouse: Close
+[0m14:36:31.022990 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '43d75797-2adc-4a7d-9a50-d4494c2cf346', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002259D5F7A00>]}
+[0m14:36:31.023567 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:36:31.023902 [debug] [MainThread]: On master: BEGIN
+[0m14:36:31.024194 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:36:31.024855 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m14:36:31.025230 [debug] [MainThread]: On master: COMMIT
+[0m14:36:31.025528 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:36:31.025819 [debug] [MainThread]: On master: COMMIT
+[0m14:36:31.026403 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:36:31.026757 [debug] [MainThread]: On master: Close
+[0m14:36:31.031070 [debug] [Thread-1 (]: Began running node test.northwind_dw.assert_fact_sales_grain
+[0m14:36:31.031557 [info ] [Thread-1 (]: 1 of 5 START test assert_fact_sales_grain ...................................... [RUN]
+[0m14:36:31.032650 [debug] [Thread-1 (]: Acquiring new duckdb connection 'test.northwind_dw.assert_fact_sales_grain'
+[0m14:36:31.033090 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.assert_fact_sales_grain
+[0m14:36:31.040048 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.assert_fact_sales_grain"
+[0m14:36:31.041278 [debug] [Thread-1 (]: Began executing node test.northwind_dw.assert_fact_sales_grain
+[0m14:36:31.042377 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:36:31.042823 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_grain"} */
+select database_name, type from duckdb_databases()
+[0m14:36:31.043200 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m14:36:31.044977 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:36:31.047300 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:36:31.047756 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_grain"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('northwind')
+                      and lower(schema_name) = lower('main_dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m14:36:31.050580 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:36:31.078061 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.assert_fact_sales_grain"
+[0m14:36:31.079549 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:36:31.079980 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: BEGIN
+[0m14:36:31.080980 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:36:31.081379 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:36:31.081747 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_grain"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  select
+    source_system,
+    order_id,
+    product_key,
+    count(*) as n
+from "northwind"."main_warehouse"."fact_sales"
+group by
+    source_system,
+    order_id,
+    product_key
+having count(*) > 1
+  
+  
+      
+    ) dbt_internal_test
+[0m14:36:31.088129 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m14:36:31.093814 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: ROLLBACK
+[0m14:36:31.094582 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: Close
+[0m14:36:31.095342 [info ] [Thread-1 (]: 1 of 5 PASS assert_fact_sales_grain ............................................ [[32mPASS[0m in 0.06s]
+[0m14:36:31.096280 [debug] [Thread-1 (]: Finished running node test.northwind_dw.assert_fact_sales_grain
+[0m14:36:31.096759 [debug] [Thread-1 (]: Began running node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:36:31.097177 [info ] [Thread-1 (]: 2 of 5 START test assert_fact_sales_reconciles_with_raw ........................ [RUN]
+[0m14:36:31.097951 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.assert_fact_sales_grain, now test.northwind_dw.assert_fact_sales_reconciles_with_raw)
+[0m14:36:31.098365 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:36:31.101243 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:36:31.102661 [debug] [Thread-1 (]: Began executing node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:36:31.104609 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:36:31.105729 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:36:31.106201 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: BEGIN
+[0m14:36:31.106588 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:36:31.107371 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:36:31.107755 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:36:31.108142 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_reconciles_with_raw"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- ยอดขายสุทธิต้องไม่ติดลบ
+
+select source_system,
+    order_id,
+    quantity,
+    unit_price,
+    discount,
+    net_amount
+from "northwind"."main_warehouse"."fact_sales"
+where net_amount < 0
+  
+  
+      
+    ) dbt_internal_test
+[0m14:36:31.111569 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m14:36:31.115886 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: ROLLBACK
+[0m14:36:31.116835 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: Close
+[0m14:36:31.117659 [info ] [Thread-1 (]: 2 of 5 PASS assert_fact_sales_reconciles_with_raw .............................. [[32mPASS[0m in 0.02s]
+[0m14:36:31.118615 [debug] [Thread-1 (]: Finished running node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:36:31.119099 [debug] [Thread-1 (]: Began running node test.northwind_dw.assert_net_amount_not_negative
+[0m14:36:31.119509 [info ] [Thread-1 (]: 3 of 5 START test assert_net_amount_not_negative ............................... [RUN]
+[0m14:36:31.120285 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.assert_fact_sales_reconciles_with_raw, now test.northwind_dw.assert_net_amount_not_negative)
+[0m14:36:31.120858 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.assert_net_amount_not_negative
+[0m14:36:31.124257 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:36:31.125835 [debug] [Thread-1 (]: Began executing node test.northwind_dw.assert_net_amount_not_negative
+[0m14:36:31.128204 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:36:31.129556 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:36:31.129988 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: BEGIN
+[0m14:36:31.130356 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:36:31.131350 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:36:31.131744 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:36:31.132142 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_net_amount_not_negative"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  --ยอดขายรวมในคลังต้องเท่ากับยอดที่คํานวณตรงจากชั้น raw ของ 2 ระบบ
+
+with source_total as (
+    select sum(quantity * unit_price * (1 - discount)) as amount
+    from (
+        select quantity, unit_price, discount
+        from "northwind"."raw"."order_details"
+        union all
+        select quantity, unit_price, discount
+        from "northwind"."raw"."legacy_order_details"
+    )
+),
+warehouse_total as (
+    select sum(net_amount) as amount from "northwind"."main_warehouse"."fact_sales"
+)
+select s.amount, w.amount, w.amount - s.amount as difference
+from source_total s cross join warehouse_total w
+where abs(w.amount - s.amount) > 0.01
+  
+  
+      
+    ) dbt_internal_test
+[0m14:36:31.140090 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m14:36:31.142253 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: ROLLBACK
+[0m14:36:31.143068 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: Close
+[0m14:36:31.143895 [info ] [Thread-1 (]: 3 of 5 PASS assert_net_amount_not_negative ..................................... [[32mPASS[0m in 0.02s]
+[0m14:36:31.144955 [debug] [Thread-1 (]: Finished running node test.northwind_dw.assert_net_amount_not_negative
+[0m14:36:31.145474 [debug] [Thread-1 (]: Began running node test.northwind_dw.discount
+[0m14:36:31.146098 [info ] [Thread-1 (]: 4 of 5 START test discount ..................................................... [RUN]
+[0m14:36:31.147126 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.assert_net_amount_not_negative, now test.northwind_dw.discount)
+[0m14:36:31.147528 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.discount
+[0m14:36:31.150554 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.discount"
+[0m14:36:31.152340 [debug] [Thread-1 (]: Began executing node test.northwind_dw.discount
+[0m14:36:31.154631 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.discount"
+[0m14:36:31.155619 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.discount"
+[0m14:36:31.156055 [debug] [Thread-1 (]: On test.northwind_dw.discount: BEGIN
+[0m14:36:31.156408 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:36:31.157193 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:36:31.157569 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.discount"
+[0m14:36:31.157949 [debug] [Thread-1 (]: On test.northwind_dw.discount: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.discount"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  --ส่วนลดอยู่ระหว่าง 0 ถึง 1
+
+select source_system, order_id, discount
+from "northwind"."main_warehouse"."fact_sales"
+where discount < 0
+    or discount > 1
+  
+  
+      
+    ) dbt_internal_test
+[0m14:36:31.160915 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:36:31.162954 [debug] [Thread-1 (]: On test.northwind_dw.discount: ROLLBACK
+[0m14:36:31.163883 [debug] [Thread-1 (]: On test.northwind_dw.discount: Close
+[0m14:36:31.164633 [info ] [Thread-1 (]: 4 of 5 PASS discount ........................................................... [[32mPASS[0m in 0.02s]
+[0m14:36:31.166306 [debug] [Thread-1 (]: Finished running node test.northwind_dw.discount
+[0m14:36:31.166808 [debug] [Thread-1 (]: Began running node test.northwind_dw.shipped_date
+[0m14:36:31.167305 [info ] [Thread-1 (]: 5 of 5 START test shipped_date ................................................. [RUN]
+[0m14:36:31.168546 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.discount, now test.northwind_dw.shipped_date)
+[0m14:36:31.168986 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.shipped_date
+[0m14:36:31.172806 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.shipped_date"
+[0m14:36:31.174597 [debug] [Thread-1 (]: Began executing node test.northwind_dw.shipped_date
+[0m14:36:31.176603 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.shipped_date"
+[0m14:36:31.177782 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.shipped_date"
+[0m14:36:31.178475 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: BEGIN
+[0m14:36:31.179024 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:36:31.180588 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:36:31.181007 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.shipped_date"
+[0m14:36:31.181383 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.shipped_date"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  --วันส่งไม่มาก่อนวันสั่งซื้อ
+
+select f.order_id, d.full_date, f.shipped_date
+from "northwind"."main_warehouse"."fact_sales" f
+join "northwind"."main_warehouse"."dim_date" d
+    on d.date_key = f.order_date_key
+where f.shipped_date < d.full_date
+  
+  
+      
+    ) dbt_internal_test
+[0m14:36:31.187251 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m14:36:31.189212 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: ROLLBACK
+[0m14:36:31.190081 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: Close
+[0m14:36:31.190898 [info ] [Thread-1 (]: 5 of 5 PASS shipped_date ....................................................... [[32mPASS[0m in 0.02s]
+[0m14:36:31.191798 [debug] [Thread-1 (]: Finished running node test.northwind_dw.shipped_date
+[0m14:36:31.194206 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:36:31.194806 [debug] [MainThread]: On master: BEGIN
+[0m14:36:31.195366 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m14:36:31.196218 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m14:36:31.196587 [debug] [MainThread]: On master: COMMIT
+[0m14:36:31.196907 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:36:31.197222 [debug] [MainThread]: On master: COMMIT
+[0m14:36:31.197843 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:36:31.198228 [debug] [MainThread]: On master: Close
+[0m14:36:31.198687 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:36:31.199116 [debug] [MainThread]: Connection 'list_northwind_main_warehouse' was properly closed.
+[0m14:36:31.199734 [debug] [MainThread]: Connection 'test.northwind_dw.shipped_date' was properly closed.
+[0m14:36:31.200218 [info ] [MainThread]: 
+[0m14:36:31.201326 [info ] [MainThread]: Finished running 5 data tests in 0 hours 0 minutes and 0.38 seconds (0.38s).
+[0m14:36:31.202964 [debug] [MainThread]: Command end result
+[0m14:36:31.253063 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\manifest.json
+[0m14:36:31.256829 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\semantic_manifest.json
+[0m14:36:31.260243 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\osi_document.json
+[0m14:36:31.271159 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\run_results.json
+[0m14:36:31.271608 [info ] [MainThread]: 
+[0m14:36:31.272353 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:36:31.272901 [info ] [MainThread]: 
+[0m14:36:31.273460 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5
+[0m14:36:31.274740 [debug] [MainThread]: Command `python -m dbt.cli.main test` succeeded at 14:36:31.274582 after 1.99 seconds
+[0m14:36:31.275214 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002259D5BDCD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002259D9636A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002259D963540>]}
+[0m14:36:31.275676 [debug] [MainThread]: Flushing usage events
+[0m14:36:33.741787 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:48:27.544706 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002312B099160>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023128BC4B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002312DB7BC50>]}
+
+
+============================== 14:48:27.550401 | 10a9018d-ae05-461d-9dec-a538af5feaab ==============================
+[0m14:48:27.550401 [info ] [MainThread]: Running with dbt=1.12.7
+[0m14:48:27.551540 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\Documents\\Github\\nw_dw_6830205939', 'invocation_command': 'dbt test --select test_type:singular', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Admin\\Documents\\Github\\nw_dw_6830205939\\logs'}
+[0m14:48:27.929191 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '10a9018d-ae05-461d-9dec-a538af5feaab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002312DF02D70>]}
+[0m14:48:28.020477 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '10a9018d-ae05-461d-9dec-a538af5feaab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002312DF9D370>]}
+[0m14:48:28.024329 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m14:48:28.386914 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m14:48:28.630394 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m14:48:28.631368 [debug] [MainThread]: Partial parsing: added file: northwind_dw://tests\warn_quantity_is_positive.sql
+[0m14:48:28.920072 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '10a9018d-ae05-461d-9dec-a538af5feaab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002312DF23150>]}
+[0m14:48:29.113325 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\manifest.json
+[0m14:48:29.117051 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\semantic_manifest.json
+[0m14:48:29.157042 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\osi_document.json
+[0m14:48:29.200327 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '10a9018d-ae05-461d-9dec-a538af5feaab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002312E6F0AA0>]}
+[0m14:48:29.201166 [info ] [MainThread]: Found 15 models, 33 data tests, 9 sources, 512 macros
+[0m14:48:29.201726 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '10a9018d-ae05-461d-9dec-a538af5feaab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002312E816350>]}
+[0m14:48:29.204399 [info ] [MainThread]: 
+[0m14:48:29.204972 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:48:29.205882 [info ] [MainThread]: 
+[0m14:48:29.208364 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m14:48:29.217947 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_northwind_main_staging'
+[0m14:48:29.339128 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m14:48:29.353696 [debug] [ThreadPool]: On list_northwind_main_staging: BEGIN
+[0m14:48:29.355433 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:48:29.416819 [debug] [ThreadPool]: SQL status: OK in 0.061 seconds
+[0m14:48:29.417472 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m14:48:29.417853 [debug] [ThreadPool]: On list_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_main_staging"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_staging'
+    and lower(table_catalog) = 'northwind'
+  
+[0m14:48:29.445057 [debug] [ThreadPool]: SQL status: OK in 0.026 seconds
+[0m14:48:29.448015 [debug] [ThreadPool]: On list_northwind_main_staging: ROLLBACK
+[0m14:48:29.449471 [debug] [ThreadPool]: On list_northwind_main_staging: Close
+[0m14:48:29.450535 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind_main_staging, now list_northwind_main_warehouse)
+[0m14:48:29.453981 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_warehouse"
+[0m14:48:29.454865 [debug] [ThreadPool]: On list_northwind_main_warehouse: BEGIN
+[0m14:48:29.455353 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m14:48:29.456354 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m14:48:29.456744 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_warehouse"
+[0m14:48:29.457072 [debug] [ThreadPool]: On list_northwind_main_warehouse: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_main_warehouse"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_warehouse'
+    and lower(table_catalog) = 'northwind'
+  
+[0m14:48:29.461450 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m14:48:29.464625 [debug] [ThreadPool]: On list_northwind_main_warehouse: ROLLBACK
+[0m14:48:29.465654 [debug] [ThreadPool]: On list_northwind_main_warehouse: Close
+[0m14:48:29.468326 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '10a9018d-ae05-461d-9dec-a538af5feaab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002312EA02410>]}
+[0m14:48:29.469028 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:48:29.469803 [debug] [MainThread]: On master: BEGIN
+[0m14:48:29.470369 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:48:29.472429 [debug] [MainThread]: SQL status: OK in 0.002 seconds
+[0m14:48:29.473016 [debug] [MainThread]: On master: COMMIT
+[0m14:48:29.473374 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:48:29.473695 [debug] [MainThread]: On master: COMMIT
+[0m14:48:29.474537 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:48:29.475028 [debug] [MainThread]: On master: Close
+[0m14:48:29.480608 [debug] [Thread-1 (]: Began running node test.northwind_dw.assert_fact_sales_grain
+[0m14:48:29.481171 [info ] [Thread-1 (]: 1 of 5 START test assert_fact_sales_grain ...................................... [RUN]
+[0m14:48:29.482376 [debug] [Thread-1 (]: Acquiring new duckdb connection 'test.northwind_dw.assert_fact_sales_grain'
+[0m14:48:29.482810 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.assert_fact_sales_grain
+[0m14:48:29.490362 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.assert_fact_sales_grain"
+[0m14:48:29.491939 [debug] [Thread-1 (]: Began executing node test.northwind_dw.assert_fact_sales_grain
+[0m14:48:29.493306 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:48:29.493772 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_grain"} */
+select database_name, type from duckdb_databases()
+[0m14:48:29.494165 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m14:48:29.496321 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:48:29.498524 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:48:29.499102 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_grain"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('northwind')
+                      and lower(schema_name) = lower('main_dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m14:48:29.501829 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:48:29.531801 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.assert_fact_sales_grain"
+[0m14:48:29.533382 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:48:29.533874 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: BEGIN
+[0m14:48:29.535090 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:48:29.535639 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:48:29.536322 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_grain"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  select
+    source_system,
+    order_id,
+    product_key,
+    count(*) as n
+from "northwind"."main_warehouse"."fact_sales"
+group by
+    source_system,
+    order_id,
+    product_key
+having count(*) > 1
+  
+  
+      
+    ) dbt_internal_test
+[0m14:48:29.543280 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m14:48:29.548726 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: ROLLBACK
+[0m14:48:29.549815 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: Close
+[0m14:48:29.550865 [info ] [Thread-1 (]: 1 of 5 PASS assert_fact_sales_grain ............................................ [[32mPASS[0m in 0.07s]
+[0m14:48:29.551945 [debug] [Thread-1 (]: Finished running node test.northwind_dw.assert_fact_sales_grain
+[0m14:48:29.552596 [debug] [Thread-1 (]: Began running node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:48:29.553344 [info ] [Thread-1 (]: 2 of 5 START test assert_fact_sales_reconciles_with_raw ........................ [RUN]
+[0m14:48:29.554203 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.assert_fact_sales_grain, now test.northwind_dw.assert_fact_sales_reconciles_with_raw)
+[0m14:48:29.554873 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:48:29.557632 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:48:29.558693 [debug] [Thread-1 (]: Began executing node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:48:29.560598 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:48:29.561718 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:48:29.562152 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: BEGIN
+[0m14:48:29.562519 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:48:29.563720 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:48:29.564252 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:48:29.564829 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_reconciles_with_raw"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- ยอดขายสุทธิต้องไม่ติดลบ
+
+select source_system,
+    order_id,
+    quantity,
+    unit_price,
+    discount,
+    net_amount
+from "northwind"."main_warehouse"."fact_sales"
+where net_amount < 0
+  
+  
+      
+    ) dbt_internal_test
+[0m14:48:29.567943 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:48:29.572751 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: ROLLBACK
+[0m14:48:29.574036 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: Close
+[0m14:48:29.575657 [info ] [Thread-1 (]: 2 of 5 PASS assert_fact_sales_reconciles_with_raw .............................. [[32mPASS[0m in 0.02s]
+[0m14:48:29.576930 [debug] [Thread-1 (]: Finished running node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:48:29.577689 [debug] [Thread-1 (]: Began running node test.northwind_dw.assert_net_amount_not_negative
+[0m14:48:29.578376 [info ] [Thread-1 (]: 3 of 5 START test assert_net_amount_not_negative ............................... [RUN]
+[0m14:48:29.579515 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.assert_fact_sales_reconciles_with_raw, now test.northwind_dw.assert_net_amount_not_negative)
+[0m14:48:29.580118 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.assert_net_amount_not_negative
+[0m14:48:29.584098 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:48:29.585671 [debug] [Thread-1 (]: Began executing node test.northwind_dw.assert_net_amount_not_negative
+[0m14:48:29.589649 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:48:29.591563 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:48:29.592338 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: BEGIN
+[0m14:48:29.592981 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:48:29.594113 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:48:29.594631 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:48:29.595158 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_net_amount_not_negative"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  --ยอดขายรวมในคลังต้องเท่ากับยอดที่คํานวณตรงจากชั้น raw ของ 2 ระบบ
+
+with source_total as (
+    select sum(quantity * unit_price * (1 - discount)) as amount
+    from (
+        select quantity, unit_price, discount
+        from "northwind"."raw"."order_details"
+        union all
+        select quantity, unit_price, discount
+        from "northwind"."raw"."legacy_order_details"
+    )
+),
+warehouse_total as (
+    select sum(net_amount) as amount from "northwind"."main_warehouse"."fact_sales"
+)
+select s.amount, w.amount, w.amount - s.amount as difference
+from source_total s cross join warehouse_total w
+where abs(w.amount - s.amount) > 0.01
+  
+  
+      
+    ) dbt_internal_test
+[0m14:48:29.601690 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m14:48:29.604288 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: ROLLBACK
+[0m14:48:29.606085 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: Close
+[0m14:48:29.607092 [info ] [Thread-1 (]: 3 of 5 PASS assert_net_amount_not_negative ..................................... [[32mPASS[0m in 0.03s]
+[0m14:48:29.608231 [debug] [Thread-1 (]: Finished running node test.northwind_dw.assert_net_amount_not_negative
+[0m14:48:29.608786 [debug] [Thread-1 (]: Began running node test.northwind_dw.discount
+[0m14:48:29.609367 [info ] [Thread-1 (]: 4 of 5 START test discount ..................................................... [RUN]
+[0m14:48:29.610153 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.assert_net_amount_not_negative, now test.northwind_dw.discount)
+[0m14:48:29.610592 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.discount
+[0m14:48:29.612813 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.discount"
+[0m14:48:29.613915 [debug] [Thread-1 (]: Began executing node test.northwind_dw.discount
+[0m14:48:29.615802 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.discount"
+[0m14:48:29.616987 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.discount"
+[0m14:48:29.617433 [debug] [Thread-1 (]: On test.northwind_dw.discount: BEGIN
+[0m14:48:29.618120 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:48:29.619860 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:48:29.620487 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.discount"
+[0m14:48:29.621271 [debug] [Thread-1 (]: On test.northwind_dw.discount: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.discount"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  --ส่วนลดอยู่ระหว่าง 0 ถึง 1
+
+select source_system, order_id, discount
+from "northwind"."main_warehouse"."fact_sales"
+where discount < 0
+    or discount > 1
+  
+  
+      
+    ) dbt_internal_test
+[0m14:48:29.624124 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:48:29.626679 [debug] [Thread-1 (]: On test.northwind_dw.discount: ROLLBACK
+[0m14:48:29.627899 [debug] [Thread-1 (]: On test.northwind_dw.discount: Close
+[0m14:48:29.628725 [info ] [Thread-1 (]: 4 of 5 PASS discount ........................................................... [[32mPASS[0m in 0.02s]
+[0m14:48:29.629632 [debug] [Thread-1 (]: Finished running node test.northwind_dw.discount
+[0m14:48:29.630089 [debug] [Thread-1 (]: Began running node test.northwind_dw.shipped_date
+[0m14:48:29.630478 [info ] [Thread-1 (]: 5 of 5 START test shipped_date ................................................. [RUN]
+[0m14:48:29.631158 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.discount, now test.northwind_dw.shipped_date)
+[0m14:48:29.631558 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.shipped_date
+[0m14:48:29.635066 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.shipped_date"
+[0m14:48:29.636371 [debug] [Thread-1 (]: Began executing node test.northwind_dw.shipped_date
+[0m14:48:29.639419 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.shipped_date"
+[0m14:48:29.641409 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.shipped_date"
+[0m14:48:29.642155 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: BEGIN
+[0m14:48:29.642684 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:48:29.644023 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:48:29.644603 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.shipped_date"
+[0m14:48:29.645129 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.shipped_date"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  --วันส่งไม่มาก่อนวันสั่งซื้อ
+
+select f.order_id, d.full_date, f.shipped_date
+from "northwind"."main_warehouse"."fact_sales" f
+join "northwind"."main_warehouse"."dim_date" d
+    on d.date_key = f.order_date_key
+where f.shipped_date < d.full_date
+  
+  
+      
+    ) dbt_internal_test
+[0m14:48:29.650234 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m14:48:29.652512 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: ROLLBACK
+[0m14:48:29.653340 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: Close
+[0m14:48:29.654140 [info ] [Thread-1 (]: 5 of 5 PASS shipped_date ....................................................... [[32mPASS[0m in 0.02s]
+[0m14:48:29.655734 [debug] [Thread-1 (]: Finished running node test.northwind_dw.shipped_date
+[0m14:48:29.658836 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:48:29.659501 [debug] [MainThread]: On master: BEGIN
+[0m14:48:29.660183 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m14:48:29.661275 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m14:48:29.661787 [debug] [MainThread]: On master: COMMIT
+[0m14:48:29.662206 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:48:29.662564 [debug] [MainThread]: On master: COMMIT
+[0m14:48:29.663246 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:48:29.663651 [debug] [MainThread]: On master: Close
+[0m14:48:29.664268 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:48:29.664609 [debug] [MainThread]: Connection 'list_northwind_main_warehouse' was properly closed.
+[0m14:48:29.664926 [debug] [MainThread]: Connection 'test.northwind_dw.shipped_date' was properly closed.
+[0m14:48:29.665312 [info ] [MainThread]: 
+[0m14:48:29.665944 [info ] [MainThread]: Finished running 5 data tests in 0 hours 0 minutes and 0.46 seconds (0.46s).
+[0m14:48:29.667638 [debug] [MainThread]: Command end result
+[0m14:48:29.728194 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\manifest.json
+[0m14:48:29.733047 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\semantic_manifest.json
+[0m14:48:29.737202 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\osi_document.json
+[0m14:48:29.747535 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\run_results.json
+[0m14:48:29.748018 [info ] [MainThread]: 
+[0m14:48:29.748770 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:48:29.749562 [info ] [MainThread]: 
+[0m14:48:29.750178 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5
+[0m14:48:29.751638 [debug] [MainThread]: Command `python -m dbt.cli.main test` succeeded at 14:48:29.751465 after 2.44 seconds
+[0m14:48:29.752186 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002312E7C0950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002312EC147E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002312EC14940>]}
+[0m14:48:29.752762 [debug] [MainThread]: Flushing usage events
+[0m14:48:41.012264 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:49:15.194367 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018793EC9160>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000187919F0B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001879699FC50>]}
+
+
+============================== 14:49:15.200042 | 05af7a3b-485a-4dac-ac67-ebdd64e5f793 ==============================
+[0m14:49:15.200042 [info ] [MainThread]: Running with dbt=1.12.7
+[0m14:49:15.200928 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\Documents\\Github\\nw_dw_6830205939', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt test --select test_type:singular', 'log_path': 'C:\\Users\\Admin\\Documents\\Github\\nw_dw_6830205939\\logs'}
+[0m14:49:15.577322 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '05af7a3b-485a-4dac-ac67-ebdd64e5f793', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018796D46D70>]}
+[0m14:49:15.669939 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '05af7a3b-485a-4dac-ac67-ebdd64e5f793', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018796DDD370>]}
+[0m14:49:15.673453 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m14:49:15.984026 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m14:49:16.203686 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m14:49:16.205045 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://tests\warn_quantity_is_positive.sql
+[0m14:49:16.490773 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '05af7a3b-485a-4dac-ac67-ebdd64e5f793', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018796D62C50>]}
+[0m14:49:16.672365 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\manifest.json
+[0m14:49:16.676538 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\semantic_manifest.json
+[0m14:49:16.707539 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\osi_document.json
+[0m14:49:16.740313 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '05af7a3b-485a-4dac-ac67-ebdd64e5f793', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018797524AA0>]}
+[0m14:49:16.741045 [info ] [MainThread]: Found 15 models, 33 data tests, 9 sources, 512 macros
+[0m14:49:16.741641 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '05af7a3b-485a-4dac-ac67-ebdd64e5f793', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001879765DFD0>]}
+[0m14:49:16.744647 [info ] [MainThread]: 
+[0m14:49:16.745419 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:49:16.746073 [info ] [MainThread]: 
+[0m14:49:16.747185 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m14:49:16.755496 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_northwind_main_staging'
+[0m14:49:16.848114 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m14:49:16.848735 [debug] [ThreadPool]: On list_northwind_main_staging: BEGIN
+[0m14:49:16.849092 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:49:16.907676 [debug] [ThreadPool]: SQL status: OK in 0.058 seconds
+[0m14:49:16.908375 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_staging"
+[0m14:49:16.908773 [debug] [ThreadPool]: On list_northwind_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_main_staging"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_staging'
+    and lower(table_catalog) = 'northwind'
+  
+[0m14:49:16.936023 [debug] [ThreadPool]: SQL status: OK in 0.027 seconds
+[0m14:49:16.938784 [debug] [ThreadPool]: On list_northwind_main_staging: ROLLBACK
+[0m14:49:16.939964 [debug] [ThreadPool]: On list_northwind_main_staging: Close
+[0m14:49:16.941024 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind_main_staging, now list_northwind_main_warehouse)
+[0m14:49:16.942969 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_warehouse"
+[0m14:49:16.943469 [debug] [ThreadPool]: On list_northwind_main_warehouse: BEGIN
+[0m14:49:16.943940 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m14:49:16.947160 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m14:49:16.947919 [debug] [ThreadPool]: Using duckdb connection "list_northwind_main_warehouse"
+[0m14:49:16.948423 [debug] [ThreadPool]: On list_northwind_main_warehouse: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_main_warehouse"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_warehouse'
+    and lower(table_catalog) = 'northwind'
+  
+[0m14:49:16.952424 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m14:49:16.954095 [debug] [ThreadPool]: On list_northwind_main_warehouse: ROLLBACK
+[0m14:49:16.955016 [debug] [ThreadPool]: On list_northwind_main_warehouse: Close
+[0m14:49:16.957185 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '05af7a3b-485a-4dac-ac67-ebdd64e5f793', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000187978464E0>]}
+[0m14:49:16.957759 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:49:16.958088 [debug] [MainThread]: On master: BEGIN
+[0m14:49:16.958388 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:49:16.959017 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m14:49:16.959349 [debug] [MainThread]: On master: COMMIT
+[0m14:49:16.959637 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:49:16.959922 [debug] [MainThread]: On master: COMMIT
+[0m14:49:16.960619 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:49:16.960964 [debug] [MainThread]: On master: Close
+[0m14:49:16.964966 [debug] [Thread-1 (]: Began running node test.northwind_dw.assert_fact_sales_grain
+[0m14:49:16.965459 [info ] [Thread-1 (]: 1 of 6 START test assert_fact_sales_grain ...................................... [RUN]
+[0m14:49:16.966237 [debug] [Thread-1 (]: Acquiring new duckdb connection 'test.northwind_dw.assert_fact_sales_grain'
+[0m14:49:16.966772 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.assert_fact_sales_grain
+[0m14:49:16.974285 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.assert_fact_sales_grain"
+[0m14:49:16.975749 [debug] [Thread-1 (]: Began executing node test.northwind_dw.assert_fact_sales_grain
+[0m14:49:16.977032 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:49:16.977644 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_grain"} */
+select database_name, type from duckdb_databases()
+[0m14:49:16.978043 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m14:49:16.979568 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:49:16.983052 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:49:16.984065 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_grain"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('northwind')
+                      and lower(schema_name) = lower('main_dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m14:49:16.988684 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m14:49:17.017670 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.assert_fact_sales_grain"
+[0m14:49:17.019241 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:49:17.019752 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: BEGIN
+[0m14:49:17.020917 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:49:17.021910 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_grain"
+[0m14:49:17.022497 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_grain"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  select
+    source_system,
+    order_id,
+    product_key,
+    count(*) as n
+from "northwind"."main_warehouse"."fact_sales"
+group by
+    source_system,
+    order_id,
+    product_key
+having count(*) > 1
+  
+  
+      
+    ) dbt_internal_test
+[0m14:49:17.027483 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m14:49:17.033305 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: ROLLBACK
+[0m14:49:17.034088 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_grain: Close
+[0m14:49:17.034814 [info ] [Thread-1 (]: 1 of 6 PASS assert_fact_sales_grain ............................................ [[32mPASS[0m in 0.07s]
+[0m14:49:17.035674 [debug] [Thread-1 (]: Finished running node test.northwind_dw.assert_fact_sales_grain
+[0m14:49:17.036151 [debug] [Thread-1 (]: Began running node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:49:17.036582 [info ] [Thread-1 (]: 2 of 6 START test assert_fact_sales_reconciles_with_raw ........................ [RUN]
+[0m14:49:17.037384 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.assert_fact_sales_grain, now test.northwind_dw.assert_fact_sales_reconciles_with_raw)
+[0m14:49:17.038305 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:49:17.040940 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:49:17.042191 [debug] [Thread-1 (]: Began executing node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:49:17.044232 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:49:17.045329 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:49:17.045812 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: BEGIN
+[0m14:49:17.046191 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:49:17.047043 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:49:17.047436 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_fact_sales_reconciles_with_raw"
+[0m14:49:17.047866 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_fact_sales_reconciles_with_raw"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- ยอดขายสุทธิต้องไม่ติดลบ
+
+select source_system,
+    order_id,
+    quantity,
+    unit_price,
+    discount,
+    net_amount
+from "northwind"."main_warehouse"."fact_sales"
+where net_amount < 0
+  
+  
+      
+    ) dbt_internal_test
+[0m14:49:17.053057 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m14:49:17.071894 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: ROLLBACK
+[0m14:49:17.073449 [debug] [Thread-1 (]: On test.northwind_dw.assert_fact_sales_reconciles_with_raw: Close
+[0m14:49:17.074484 [info ] [Thread-1 (]: 2 of 6 PASS assert_fact_sales_reconciles_with_raw .............................. [[32mPASS[0m in 0.04s]
+[0m14:49:17.075311 [debug] [Thread-1 (]: Finished running node test.northwind_dw.assert_fact_sales_reconciles_with_raw
+[0m14:49:17.075787 [debug] [Thread-1 (]: Began running node test.northwind_dw.assert_net_amount_not_negative
+[0m14:49:17.076189 [info ] [Thread-1 (]: 3 of 6 START test assert_net_amount_not_negative ............................... [RUN]
+[0m14:49:17.077188 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.assert_fact_sales_reconciles_with_raw, now test.northwind_dw.assert_net_amount_not_negative)
+[0m14:49:17.077764 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.assert_net_amount_not_negative
+[0m14:49:17.082484 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:49:17.084381 [debug] [Thread-1 (]: Began executing node test.northwind_dw.assert_net_amount_not_negative
+[0m14:49:17.086376 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:49:17.087538 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:49:17.088111 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: BEGIN
+[0m14:49:17.088763 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:49:17.090021 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:49:17.090610 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.assert_net_amount_not_negative"
+[0m14:49:17.091181 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.assert_net_amount_not_negative"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  --ยอดขายรวมในคลังต้องเท่ากับยอดที่คํานวณตรงจากชั้น raw ของ 2 ระบบ
+
+with source_total as (
+    select sum(quantity * unit_price * (1 - discount)) as amount
+    from (
+        select quantity, unit_price, discount
+        from "northwind"."raw"."order_details"
+        union all
+        select quantity, unit_price, discount
+        from "northwind"."raw"."legacy_order_details"
+    )
+),
+warehouse_total as (
+    select sum(net_amount) as amount from "northwind"."main_warehouse"."fact_sales"
+)
+select s.amount, w.amount, w.amount - s.amount as difference
+from source_total s cross join warehouse_total w
+where abs(w.amount - s.amount) > 0.01
+  
+  
+      
+    ) dbt_internal_test
+[0m14:49:17.096852 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m14:49:17.100384 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: ROLLBACK
+[0m14:49:17.101579 [debug] [Thread-1 (]: On test.northwind_dw.assert_net_amount_not_negative: Close
+[0m14:49:17.102447 [info ] [Thread-1 (]: 3 of 6 PASS assert_net_amount_not_negative ..................................... [[32mPASS[0m in 0.03s]
+[0m14:49:17.103317 [debug] [Thread-1 (]: Finished running node test.northwind_dw.assert_net_amount_not_negative
+[0m14:49:17.103777 [debug] [Thread-1 (]: Began running node test.northwind_dw.discount
+[0m14:49:17.104177 [info ] [Thread-1 (]: 4 of 6 START test discount ..................................................... [RUN]
+[0m14:49:17.106138 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.assert_net_amount_not_negative, now test.northwind_dw.discount)
+[0m14:49:17.106907 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.discount
+[0m14:49:17.109807 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.discount"
+[0m14:49:17.110912 [debug] [Thread-1 (]: Began executing node test.northwind_dw.discount
+[0m14:49:17.112771 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.discount"
+[0m14:49:17.113807 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.discount"
+[0m14:49:17.114235 [debug] [Thread-1 (]: On test.northwind_dw.discount: BEGIN
+[0m14:49:17.114591 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:49:17.115475 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:49:17.115884 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.discount"
+[0m14:49:17.116258 [debug] [Thread-1 (]: On test.northwind_dw.discount: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.discount"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  --ส่วนลดอยู่ระหว่าง 0 ถึง 1
+
+select source_system, order_id, discount
+from "northwind"."main_warehouse"."fact_sales"
+where discount < 0
+    or discount > 1
+  
+  
+      
+    ) dbt_internal_test
+[0m14:49:17.118602 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:49:17.120515 [debug] [Thread-1 (]: On test.northwind_dw.discount: ROLLBACK
+[0m14:49:17.121468 [debug] [Thread-1 (]: On test.northwind_dw.discount: Close
+[0m14:49:17.122413 [info ] [Thread-1 (]: 4 of 6 PASS discount ........................................................... [[32mPASS[0m in 0.02s]
+[0m14:49:17.124019 [debug] [Thread-1 (]: Finished running node test.northwind_dw.discount
+[0m14:49:17.124980 [debug] [Thread-1 (]: Began running node test.northwind_dw.shipped_date
+[0m14:49:17.125721 [info ] [Thread-1 (]: 5 of 6 START test shipped_date ................................................. [RUN]
+[0m14:49:17.126904 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.discount, now test.northwind_dw.shipped_date)
+[0m14:49:17.127624 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.shipped_date
+[0m14:49:17.130966 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.shipped_date"
+[0m14:49:17.132475 [debug] [Thread-1 (]: Began executing node test.northwind_dw.shipped_date
+[0m14:49:17.134631 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.shipped_date"
+[0m14:49:17.135790 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.shipped_date"
+[0m14:49:17.136226 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: BEGIN
+[0m14:49:17.136599 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:49:17.137583 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:49:17.138690 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.shipped_date"
+[0m14:49:17.139477 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.shipped_date"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  --วันส่งไม่มาก่อนวันสั่งซื้อ
+
+select f.order_id, d.full_date, f.shipped_date
+from "northwind"."main_warehouse"."fact_sales" f
+join "northwind"."main_warehouse"."dim_date" d
+    on d.date_key = f.order_date_key
+where f.shipped_date < d.full_date
+  
+  
+      
+    ) dbt_internal_test
+[0m14:49:17.145072 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m14:49:17.146979 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: ROLLBACK
+[0m14:49:17.147700 [debug] [Thread-1 (]: On test.northwind_dw.shipped_date: Close
+[0m14:49:17.148460 [info ] [Thread-1 (]: 5 of 6 PASS shipped_date ....................................................... [[32mPASS[0m in 0.02s]
+[0m14:49:17.149615 [debug] [Thread-1 (]: Finished running node test.northwind_dw.shipped_date
+[0m14:49:17.150173 [debug] [Thread-1 (]: Began running node test.northwind_dw.warn_quantity_is_positive
+[0m14:49:17.150928 [info ] [Thread-1 (]: 6 of 6 START test warn_quantity_is_positive .................................... [RUN]
+[0m14:49:17.151712 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind_dw.shipped_date, now test.northwind_dw.warn_quantity_is_positive)
+[0m14:49:17.152123 [debug] [Thread-1 (]: Began compiling node test.northwind_dw.warn_quantity_is_positive
+[0m14:49:17.155174 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind_dw.warn_quantity_is_positive"
+[0m14:49:17.157547 [debug] [Thread-1 (]: Began executing node test.northwind_dw.warn_quantity_is_positive
+[0m14:49:17.161778 [debug] [Thread-1 (]: Writing runtime sql for node "test.northwind_dw.warn_quantity_is_positive"
+[0m14:49:17.162903 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.warn_quantity_is_positive"
+[0m14:49:17.163351 [debug] [Thread-1 (]: On test.northwind_dw.warn_quantity_is_positive: BEGIN
+[0m14:49:17.163767 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:49:17.164873 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:49:17.165284 [debug] [Thread-1 (]: Using duckdb connection "test.northwind_dw.warn_quantity_is_positive"
+[0m14:49:17.165697 [debug] [Thread-1 (]: On test.northwind_dw.warn_quantity_is_positive: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "test.northwind_dw.warn_quantity_is_positive"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+select source_system, order_id,
+    quantity, unit_price
+from "northwind"."main_warehouse"."fact_sales"
+where quantity <= 0
+  
+  
+      
+    ) dbt_internal_test
+[0m14:49:17.168178 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:49:17.170185 [debug] [Thread-1 (]: On test.northwind_dw.warn_quantity_is_positive: ROLLBACK
+[0m14:49:17.171476 [debug] [Thread-1 (]: On test.northwind_dw.warn_quantity_is_positive: Close
+[0m14:49:17.172724 [warn ] [Thread-1 (]: 6 of 6 WARN 2 warn_quantity_is_positive ........................................ [[33mWARN 2[0m in 0.02s]
+[0m14:49:17.173992 [debug] [Thread-1 (]: Finished running node test.northwind_dw.warn_quantity_is_positive
+[0m14:49:17.177095 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:49:17.177482 [debug] [MainThread]: On master: BEGIN
+[0m14:49:17.177805 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m14:49:17.178492 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m14:49:17.178837 [debug] [MainThread]: On master: COMMIT
+[0m14:49:17.179148 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:49:17.179440 [debug] [MainThread]: On master: COMMIT
+[0m14:49:17.180056 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:49:17.180439 [debug] [MainThread]: On master: Close
+[0m14:49:17.180871 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:49:17.181174 [debug] [MainThread]: Connection 'list_northwind_main_warehouse' was properly closed.
+[0m14:49:17.181438 [debug] [MainThread]: Connection 'test.northwind_dw.warn_quantity_is_positive' was properly closed.
+[0m14:49:17.181771 [info ] [MainThread]: 
+[0m14:49:17.182215 [info ] [MainThread]: Finished running 6 data tests in 0 hours 0 minutes and 0.43 seconds (0.43s).
+[0m14:49:17.184106 [debug] [MainThread]: Command end result
+[0m14:49:17.243943 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\manifest.json
+[0m14:49:17.247517 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\semantic_manifest.json
+[0m14:49:17.251581 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\osi_document.json
+[0m14:49:17.262517 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Admin\Documents\Github\nw_dw_6830205939\target\run_results.json
+[0m14:49:17.262921 [info ] [MainThread]: 
+[0m14:49:17.263486 [info ] [MainThread]: [33mCompleted with 1 warning:[0m
+[0m14:49:17.264289 [info ] [MainThread]: 
+[0m14:49:17.265517 [warn ] [MainThread]: [[33mWARNING[0m]: in test warn_quantity_is_positive (tests\warn_quantity_is_positive.sql)
+[0m14:49:17.266047 [warn ] [MainThread]: [[33mWARNING[0m]: Got 2 results, configured to warn if != 0
+[0m14:49:17.266442 [info ] [MainThread]: 
+[0m14:49:17.266918 [info ] [MainThread]:   compiled code at target\compiled\northwind_dw\tests\warn_quantity_is_positive.sql
+[0m14:49:17.267319 [info ] [MainThread]: 
+[0m14:49:17.267749 [info ] [MainThread]: Done. PASS=5 WARN=1 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=6
+[0m14:49:17.268884 [debug] [MainThread]: Command `python -m dbt.cli.main test` succeeded at 14:49:17.268741 after 2.32 seconds
+[0m14:49:17.269350 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018797603350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018797A48260>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018797A48470>]}
+[0m14:49:17.269772 [debug] [MainThread]: Flushing usage events
+[0m14:49:17.277258 [debug] [MainThread]: An error was encountered while trying to flush usage events
